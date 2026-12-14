@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.profile/
+data/raw/*
+data/processed/*
+.env
+*.json
+!credentials.example.json
+.DS_Store
+Thumbs.db
